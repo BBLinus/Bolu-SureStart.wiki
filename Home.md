@@ -1,7 +1,7 @@
-##### Welcome to the Bolu-SureStart wiki!
+## Welcome to the Bolu-SureStart wiki!
 
 
-## Responses 
+#### Responses 
 
 _8th February, 2021_
 I am very excited for my first day as a SureStart Machine Learning mentee. I am really grateful to be in the Spring cohort of this program with students from different parts of the world being mentored by Dr. Taniya Mishra and the rest of the SureStart team. 
