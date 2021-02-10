@@ -19,7 +19,7 @@ Having seen the course content, I am excited about the new things I will be lear
 2. Scikit Learn is solely built for Machine learning not data visualisation or analysis. It would require the function of other libraries which are better suited for data analysis. 
 
 
-#### Day 2 Reflection _9th February, 2021_
+#### Day 3 Reflection _10th February, 2021_
 1. Tensors are mathematical quantities that have magnitude and can have more than 1 direction. The number of directions a tensor has is caller the rank of the tensor. 
 Tensors are used in machine learning to build neural networks. They can be represented on an array. 
 
