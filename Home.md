@@ -17,3 +17,10 @@ Having seen the course content, I am excited about the new things I will be lear
 1. In supervised learning, the machine receives training data which has been labelled by human and uses this information to predict the labels of test data. Whereas in unsupervised learning, the training data is not labelled, rather the machine is left to find patterns in the training data in order to be able to predict categorise the test data. 
 
 2. Scikit Learn is solely built for Machine learning not data visualisation or analysis. It would require the function of other libraries which are better suited for data analysis. 
+
+
+#### Day 2 Reflection _9th February, 2021_
+1. Tensors are mathematical quantities that have magnitude and can have more than 1 direction. The number of directions a tensor has is caller the rank of the tensor. 
+Tensors are used in machine learning to build neural networks. They can be represented on an array. 
+
+2. I observed that exploratory data analysis is prerequisite for machine learning models. I also observer that computations in tensorFlow does not generate a definite result except it is done within an open session.    
