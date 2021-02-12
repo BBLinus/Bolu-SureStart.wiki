@@ -24,3 +24,12 @@ Having seen the course content, I am excited about the new things I will be lear
 Tensors are used in machine learning to build neural networks. They can be represented on an array. 
 
 2. I observed that exploratory data analysis is prerequisite for machine learning models. I also observer that computations in tensorFlow does not generate a definite result except it is done within an open session.    
+
+#### Day 4 Reflection _11th February, 2021_
+A real world problem I am thinking about is a deep learning model capable of suggesting Nigerian pidgin English words to users who type in pidgin. 
+
+A deep learning algorithm I will most likely use for this is a Recurrent neural networks. This is because recurrent neural networks are well suited for Natural Language Processing, which is in the domain of my proposed problem. 
+
+I surfed on the internet for likely datasets to solve this problem and I found these: 
+https://git.io/JvHrp (Nigerian pidgin tweets and sentiments) 
+https://git.io/Jv9og 
