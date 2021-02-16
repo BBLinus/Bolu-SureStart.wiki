@@ -37,3 +37,6 @@ https://git.io/Jv9og
 #### Day 5 Reflection _12th February, 2021_
 
 Initially, I was confused as to how to build a neural network from scratch. Then I finally figured that I could learn from public notebooks on Kaggle, copy and edit them. I made one of the notebooks mine and downloaded as a .ipynb file. Further, I uploaded this project to a new gitHub repo. 
+
+#### Day 8 Reflection _15th February, 2021_
+I learnt about confusion matrix and its importance in model evaluation. 
