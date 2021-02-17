@@ -40,3 +40,8 @@ Initially, I was confused as to how to build a neural network from scratch. Then
 
 #### Day 8 Reflection _15th February, 2021_
 I learnt about confusion matrix and its importance in model evaluation. 
+
+#### Day 9 Reflection _16th February, 2021_
+1. The game took into account the records of job applicants which I had earlier accepted or rejected and trained a hiring model based on that.   
+
+2. An example of a real-world biased AI model is COMPAS (for Correctional Offender Management Profiling for Alternative Sanctions), a software in the US used to predict whether a convicted person will reoffend. This software has been found to be biased towards black people. 
