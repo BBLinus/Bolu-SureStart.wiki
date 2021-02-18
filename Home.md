@@ -49,3 +49,8 @@ I learnt about confusion matrix and its importance in model evaluation.
 #### Day 10 Reflection _17th February, 2021_
 A fully connected neural network (FCNN) differs from a convolutional neural network (CNN) differs from a convolutional neural network in the sense that all neurons in an FCNN layer are connected to all neurons in the next layer. Whereas, each neuron in a CNN layer only connects to some neurons in the next layer. Thus FCNN is a series of fully connected layers while not all layers in CNNs are fully connected layers. 
 
+The layers in CNN include convolutional layer, pooling layer, and a fully connected layer. The convolutional later filters the data and produces feature maps; the pooling layer reduces the dimension of the convolutional layer. There can be a series of convolution-pooling layer before the data is fed in to the first fully connected layer which produces a single vector. The output probability isngive by the fully connected output layer. 
+
+CNNs are preferred to FCNNs for image classification becuase FCNNs underperform when used for computer vision because images can have thousands of pixels which constitute a large input.
+
+FCNNs at however structure agnostic; they can be used with videos or images.  
