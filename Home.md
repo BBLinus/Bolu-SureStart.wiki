@@ -45,3 +45,7 @@ I learnt about confusion matrix and its importance in model evaluation.
 1. The game took into account the records of job applicants which I had earlier accepted or rejected and trained a hiring model based on that.   
 
 2. An example of a real-world biased AI model is COMPAS (for Correctional Offender Management Profiling for Alternative Sanctions), a software in the US used to predict whether a convicted person will reoffend. This software has been found to be biased towards black people. 
+
+#### Day 10 Reflection _17th February, 2021_
+A fully connected neural network (FCNN) differs from a convolutional neural network (CNN) differs from a convolutional neural network in the sense that all neurons in an FCNN layer are connected to all neurons in the next layer. Whereas, each neuron in a CNN layer only connects to some neurons in the next layer. Thus FCNN is a series of fully connected layers while not all layers in CNNs are fully connected layers. 
+
