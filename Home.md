@@ -54,3 +54,9 @@ The layers in CNN include convolutional layer, pooling layer, and a fully connec
 CNNs are preferred to FCNNs for image classification becuase FCNNs underperform when used for computer vision because images can have thousands of pixels which constitute a large input.
 
 FCNNs at however structure agnostic; they can be used with videos or images.  
+
+#### Day 11 Reflection _18th February, 2021_
+I attempted to work with the MNIST dataset. However, I had problems writing my own code as it gave some errors which I did not understand.
+
+#### Day 12 Reflection _19th February, 2021_
+This action item is the most challenging so far. My code kept breaking for about 8 hours while trying to resolve the issues and make sure that I train my first model. I eventually figured out that I had outdated conda and outdated tensorflow which affected the codes I was trying to run. I updated them and everything went well. The model training has also been running for quite some time and I hope that my laptop does not before the model completes the training. 
