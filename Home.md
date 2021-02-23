@@ -60,3 +60,6 @@ I attempted to work with the MNIST dataset. However, I had problems writing my o
 
 #### Day 12 Reflection _19th February, 2021_
 This action item is the most challenging so far. My code kept breaking for about 8 hours while trying to resolve the issues and make sure that I train my first model. I eventually figured out that I had outdated conda and outdated tensorflow which affected the codes I was trying to run. I updated them and everything went well. The model training has also been running for quite some time and I hope that my laptop does not before the model completes the training. 
+
+#### Day 15 Reflection _22nd February, 2021_
+I learnt about bias in AI and some of the ways to assess and minimise them. The main challenge for me training these models has been the run time. It takes a quite a lot of time for an epoch in an image classification to work. 
