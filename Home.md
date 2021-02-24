@@ -63,3 +63,6 @@ This action item is the most challenging so far. My code kept breaking for about
 
 #### Day 15 Reflection _22nd February, 2021_
 I learnt about bias in AI and some of the ways to assess and minimise them. The main challenge for me training these models has been the run time. It takes a quite a lot of time for an epoch in an image classification to work. 
+
+#### Day 16 Reflection _23rd February, 2021_
+The Rectified Linear Activation (ReLU) function is computationally simple as it requires no calculation of exponentials. It gets rid of the problem of vanishing gradient that plagues the sigmoid and hyperbolic tangent functions. Also, ReLU can produce a true zero output. Its linear-like behaviour also makes it easier to optimise. Finally ReLU is well-suited for training deep networks. 
