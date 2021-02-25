@@ -66,3 +66,6 @@ I learnt about bias in AI and some of the ways to assess and minimise them. The 
 
 #### Day 16 Reflection _23rd February, 2021_
 The Rectified Linear Activation (ReLU) function is computationally simple as it requires no calculation of exponentials. It gets rid of the problem of vanishing gradient that plagues the sigmoid and hyperbolic tangent functions. Also, ReLU can produce a true zero output. Its linear-like behaviour also makes it easier to optimise. Finally ReLU is well-suited for training deep networks. 
+
+#### Day 17 Reflection _24th February, 2021_
+I got to train my first regression problem. It was quite exciting doing this with google colab on my phone, because I have been having issues with my PC. I learnt about loss fucntion and how they are used to update feature weights in neural networks.  
