@@ -69,3 +69,7 @@ The Rectified Linear Activation (ReLU) function is computationally simple as it 
 
 #### Day 17 Reflection _24th February, 2021_
 I got to train my first regression problem. It was quite exciting doing this with google colab on my phone, because I have been having issues with my PC. I learnt about loss fucntion and how they are used to update feature weights in neural networks.  
+
+#### Day 18 Reflection _25th February, 2021_
+
+#### Day 19 Reflection _26th February, 2021_
