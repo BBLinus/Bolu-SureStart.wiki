@@ -71,5 +71,10 @@ The Rectified Linear Activation (ReLU) function is computationally simple as it 
 I got to train my first regression problem. It was quite exciting doing this with google colab on my phone, because I have been having issues with my PC. I learnt about loss fucntion and how they are used to update feature weights in neural networks.  
 
 #### Day 18 Reflection _25th February, 2021_
+I was able to train another model using data from from tweets on US airline. 
 
 #### Day 19 Reflection _26th February, 2021_
+Upsampling is a reversal of the process involved in convolution. It is important for building autoencoders and generative adversarial networks (GANs)
+
+#### Day 22 Reflection _1st March, 2021_
+GPT-2 has the capacity to generate a number of articles with efficiently and with a satisfactory level of coherence. There are ethical concerns about this model falling into wrong hands. For instance,spam messages from fraudsters. 
