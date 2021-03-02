@@ -77,4 +77,4 @@ I was able to train another model using data from from tweets on US airline.
 Upsampling is a reversal of the process involved in convolution. It is important for building autoencoders and generative adversarial networks (GANs)
 
 #### Day 22 Reflection _1st March, 2021_
-GPT-2 has the capacity to generate text efficiently and with a satisfactory level of coherence. There are ethical concerns about this model falling into wrong hands. For instance,spam messages from fraudsters, 
+GPT-2 has the capacity to generate text efficiently and with a satisfactory level of coherence. There are ethical concerns about this model falling into wrong hands. This may include spam messages from fraudsters, publishing fake news generated using the model. 
